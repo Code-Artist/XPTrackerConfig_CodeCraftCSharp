@@ -1,0 +1,54 @@
+[
+  {
+    "Id": "Q001",
+    "Title": "Introduction",
+    "Description": "Course Introduction",
+    "XPReward": 30,
+    "Category": "Introduction",
+    "IsHidden": false,
+    "UnlockRequirement": "",
+    "CompletionCodeHash": "83976fe9cba5a309a7d50d409a7165353e9abedc7089078e421696225d053499",
+    "SortOrder": 1,
+    "IsBonus": false,
+    "IconEmoji": "✔️"
+  },
+  {
+    "Id": "Q002",
+    "Title": "Setup Environment",
+    "Description": "Prepared system with required tools",
+    "XPReward": 30,
+    "Category": "Introduction",
+    "IsHidden": false,
+    "UnlockRequirement": "",
+    "CompletionCodeHash": "820981032057eb9d387ad3ef80a692b6d35016deac98f249b3bf5fbb06636fab",
+    "SortOrder": 2,
+    "IsBonus": false,
+    "IconEmoji": "✔️"
+  },
+  {
+    "Id": "Q003",
+    "Title": "Version Control",
+    "Description": "Introduction to Version Control",
+    "XPReward": 40,
+    "Category": "Introduction",
+    "IsHidden": false,
+    "UnlockRequirement": "",
+    "CompletionCodeHash": "bf1ac4b0f9e01ec9320f99dad67525eac6a8f261bda6d73bcc631c9c47524003",
+    "SortOrder": 3,
+    "IsBonus": false,
+    "IconEmoji": "✔️"
+  },
+  {
+    "Id": "Q004",
+    "Title": "First Application",
+    "Description": "Build First Application - XP Tracker",
+    "XPReward": 150,
+    "Category": "FirstApp",
+    "IsHidden": false,
+    "UnlockRequirement": "Level:1",
+    "CompletionCodeHash": "00e305e43d5ea855de5f0a2195f816ba740aecfee77f0a6b762e2c179ccc52d8",
+    "SortOrder": 4,
+    "IsBonus": false,
+    "IconEmoji": "⭐"
+  }
+]

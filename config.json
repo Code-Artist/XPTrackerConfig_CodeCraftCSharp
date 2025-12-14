@@ -1,0 +1,13 @@
+{
+  "Title": "Code Craft CSharp",
+  "MaxLevel": 50,
+  "XPExponent": 1.0,
+  "BaseXPRequired": 50,
+  "SecretKey": "Vcs1aKkp1v97W+7xn2QcNrTku8wU2mGmz7khNIRzwrg=",
+  "EnableEasterEggs": false,
+  "EasterEggCodes": [
+    "KONAMI",
+    "HIDDEN_POWER",
+    "SECRET_QUEST"
+  ]
+}

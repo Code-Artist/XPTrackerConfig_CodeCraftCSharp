@@ -1,0 +1,12 @@
+[
+  {
+    "Id": "ACH001",
+    "Title": "First Step",
+    "Description": "Getting ready to start",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "📦",
+    "RequiredValue": 1,
+    "Type": "LevelReached"
+  }
+]
