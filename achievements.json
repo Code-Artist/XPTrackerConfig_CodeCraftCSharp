@@ -8,5 +8,215 @@
     "IconEmoji": "📦",
     "RequiredValue": 1,
     "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH002",
+    "Title": "Recruit Programmer",
+    "Description": "Reached Level 5 — enlisted in the ranks of C# developers",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🔰",
+    "RequiredValue": 5,
+    "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH003",
+    "Title": "Private Coder",
+    "Description": "Reached Level 10 — basic training complete, environment and version control mastered",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🪖",
+    "RequiredValue": 10,
+    "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH004",
+    "Title": "Corporal Developer",
+    "Description": "Reached Level 15 — leading your first unit tests and data structures into battle",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "⭐",
+    "RequiredValue": 15,
+    "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH005",
+    "Title": "Sergeant Engineer",
+    "Description": "Reached Level 20 — commanding forms, transactions, and application architecture",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🌟",
+    "RequiredValue": 20,
+    "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH006",
+    "Title": "Lieutenant Architect",
+    "Description": "Reached Level 25 — designing and refining full application systems",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🎖️",
+    "RequiredValue": 25,
+    "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH007",
+    "Title": "Commander of Code",
+    "Description": "Reached the maximum Level 30 — a true C# programming commander",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "👑",
+    "RequiredValue": 30,
+    "Type": "LevelReached"
+  },
+  {
+    "Id": "ACH008",
+    "Title": "First Quest Completed",
+    "Description": "Completed your very first quest",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "✅",
+    "RequiredValue": 1,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH009",
+    "Title": "Quest Apprentice",
+    "Description": "Completed 5 quests — the fundamentals are taking shape",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "✨",
+    "RequiredValue": 5,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH010",
+    "Title": "Quest Adventurer",
+    "Description": "Completed 10 quests — steadily building real applications",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "💫",
+    "RequiredValue": 10,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH011",
+    "Title": "Quest Trailblazer",
+    "Description": "Completed 15 quests — carving a path through transactions and worksheets",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🌠",
+    "RequiredValue": 15,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH012",
+    "Title": "Quest Specialist",
+    "Description": "Completed 20 quests — specialized skills in forms and data handling",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🥉",
+    "RequiredValue": 20,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH013",
+    "Title": "Quest Veteran",
+    "Description": "Completed 25 quests — a seasoned hand at the codebase",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🥈",
+    "RequiredValue": 25,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH014",
+    "Title": "Quest Elite",
+    "Description": "Completed 30 quests — among the elite few nearing full mastery",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🥇",
+    "RequiredValue": 30,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH015",
+    "Title": "Quest Champion",
+    "Description": "Completed 35 quests — a champion of the full application build",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🏆",
+    "RequiredValue": 35,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH016",
+    "Title": "Full Completionist",
+    "Description": "Completed all 41 quests — the entire journey, start to finish",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "💯",
+    "RequiredValue": 41,
+    "Type": "QuestCount"
+  },
+  {
+    "Id": "ACH017",
+    "Title": "Streak Starter",
+    "Description": "Logged in 3 days in a row — the habit begins",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🔥",
+    "RequiredValue": 3,
+    "Type": "Streak"
+  },
+  {
+    "Id": "ACH018",
+    "Title": "Week Warrior",
+    "Description": "Logged in 7 days in a row — a full week of dedication",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "⚔️",
+    "RequiredValue": 7,
+    "Type": "Streak"
+  },
+  {
+    "Id": "ACH019",
+    "Title": "Fortnight Guardian",
+    "Description": "Logged in 14 days in a row — holding the line, day after day",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🛡️",
+    "RequiredValue": 14,
+    "Type": "Streak"
+  },
+  {
+    "Id": "ACH020",
+    "Title": "Monthly Marcher",
+    "Description": "Logged in 30 days in a row — a full month on the march",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🎗️",
+    "RequiredValue": 30,
+    "Type": "Streak"
+  },
+  {
+    "Id": "ACH021",
+    "Title": "Disciplined Coder",
+    "Description": "Logged in 50 days in a row — discipline forged into instinct",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "⚙️",
+    "RequiredValue": 50,
+    "Type": "Streak"
+  },
+  {
+    "Id": "ACH022",
+    "Title": "Unstoppable Force",
+    "Description": "Logged in 100 days in a row — an unstoppable force of consistency",
+    "UnlockCondition": null,
+    "IsHidden": false,
+    "IconEmoji": "🚀",
+    "RequiredValue": 100,
+    "Type": "Streak"
   }
 ]
